@@ -11,7 +11,8 @@ Mantener o seguir respondiendo incluso al enfrentarse situaciones de errores o f
 Se mantienen responsivos incluso ante aumentos en la carga de trabajo, se adapta dinamicmanete a la carga mediante el uso de flujos controlados y procesamiento basado en demanda(backpressure).
 ### Orientados a mensajes: 
 Minimizan el acoplamiento entre componentes al establecer interacciones basadas en le intercambio de mensajes de manera asíncrona.
-patrón observer 
+### Patrón Observer.
+ 
 * ventajas/desventajas 
 * frameworks reactivos 
 * operadores
