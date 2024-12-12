@@ -1,4 +1,4 @@
-# Trabajo consulta programación reactiva
+
 ## Realice una consulta sobre la programación reactiva 
 La programación reactiva es una paradigma enfocado en le trabajo con flujos de datos finitos o infinitos de manera asíncrona. su concepción y evolución ha ido ligada a la publicación de manifiesto reactivo
 ### Manifiesto Reactivo: 
@@ -13,14 +13,12 @@ Se mantienen responsivos incluso ante aumentos en la carga de trabajo, se adapta
 Minimizan el acoplamiento entre componentes al establecer interacciones basadas en le intercambio de mensajes de manera asíncrona.
 ### Patrón Observer.
 Es un mecanismo que permite observar los cambios en un objeto y notificar a los observadores , este patron es fundamental par que los eventos se realicen de forma asincrona y los observadores puedan procesarlo sus componentes son:
-* **IObservable:**Interface que deben de implementar todos los objetso que quieren ser observados, en ella se definen los metodos minimos  que se deben implementar 
-* **Concrete Observable :** C lase que desea ser observada,esta implementa IObservable y debe implementar sus métodos. 
+* **IObservable:** Interface que deben de implementar todos los objetso que quieren ser observados, en ella se definen los metodos minimos  que se deben implementar 
+* **Concrete Observable :** Clase que desea ser observada,esta implementa IObservable y debe implementar sus métodos. 
 * **IObserver:** Interfaces que deben implementar todos los objetos que desean observar los cambios de IObservable. 
 * **ConcreteObserver:** Clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
 
-
- 
-* ventajas/desventajas 
+]### Ventajas/Desventajas 
 * frameworks reactivos 
 * operadores
 
