@@ -51,10 +51,10 @@ Source(1 to 10)
   .filter(_ % 3 == 0)   // Filtra los elementos divisibles por 3
   .runWith(Sink.foreach(println)) // Imprime 6, 12, 18
 ```
-* **Monix**
-* Descripción: 
+###  **Monix**
+###  Descripción: 
 Una biblioteca funcional para programación reactiva, con soporte para flujos asíncronos (Observable) y tareas (Task).
-* **Características:**
+###  **Características:**
 * Flujos concurrentes con backpressure.
 * Integración con estructuras
 ```scala
