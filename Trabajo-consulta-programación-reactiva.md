@@ -18,7 +18,18 @@ Es un mecanismo que permite observar los cambios en un objeto y notificar a los 
 * **IObserver:** Interfaces que deben implementar todos los objetos que desean observar los cambios de IObservable. 
 * **ConcreteObserver:** Clase concreta que está atenta de los cambios de IObserver, esta clase hereda de IObserver y debe de implementar sus métodos.
 
-]### Ventajas/Desventajas 
+### Ventajas
+Mejora la escalabilidad: La programación reactiva aprovecha los recursos de forma eficiente y puede escalar fácilmente para manejar un gran número de solicitudes.
+Alta disponibilidad: La programación reactiva se diseña para asegurar que los sistemas estén disponibles durante los períodos de alta demanda.
+Mejora la eficiencia: La programación reactiva se diseña de tal manera que no se desperdicien recursos. Esto mejora la eficiencia y reduce los costos de computación.
+Simplifica la programación de aplicaciones concurrentes: La programación reactiva simplifica la creación de aplicaciones concurrentes, lo que permite a los desarrolladores centrarse en la lógica de negocios en lugar de administrar los hilos.
+Mejora el rendimiento: La programación reactiva se diseña para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación. Esto permite que la aplicación responda rápidamente a las solicitudes del usuario. 
+
+### Desventajas 
+Complejidad elevada: Requiere un conocimiento más profundo, lo que dificulta la implementación y el diagnóstico de errores.
+Curva de aprendizaje pronunciada: Los desarrolladores necesitan más tiempo para dominar los conceptos antes de aplicarlos efectivamente.
+Soporte limitado: Por ser relativamente nueva, tiene menos documentación y recursos disponibles en comparación con enfoques más tradicionales.
+
 * frameworks reactivos 
 * operadores
 
