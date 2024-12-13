@@ -57,18 +57,20 @@ Una biblioteca funcional para programación reactiva, con soporte para flujos as
 * **Características:**
 * Flujos concurrentes con backpressure.
 * Integración con estructuras
- 
+```scala
 import monix.eval.Task
 import monix.execution.Scheduler.Implicits.global
 
 val task = Task { println("Hola, Monix!") } // Define una tarea que imprime un mensaje
 task.runToFuture // Ejecuta la tarea
-
-// **Play Framework**
-// Descripción: Un framework web que utiliza programación reactiva para manejar solicitudes no bloqueantes.
-// Características:
-// - Diseño orientado a eventos y backpressure.
-// - Ideal para aplicaciones web reactivas.
+```
+### **Play Framework**
+### Descripción: 
+Un framework web que utiliza programación reactiva para manejar solicitudes no bloqueantes.
+### Características:
+* Diseño orientado a eventos y backpressure.
+* Ideal para aplicaciones web reactivas.
+```scala
 import play.api.mvc._
 import scala.concurrent.Future
 
@@ -77,7 +79,7 @@ class HomeController extends Controller {
     Future.successful(Ok("Hola, Mundo Reactivo!")) // Responde de forma asíncrona
   }
 }
-
+```
 // **Reactive Streams**
 // Descripción: Un estándar para manejar flujos de datos reactivos con backpressure.
 // Características:
@@ -143,8 +145,5 @@ Source(1 to 100)
   .throttle(10, 1.second) // Permite procesar 10 elementos por segundo
   .runWith(Sink.foreach(println))
 
-
-* frameworks reactivos 
-* operadores
 
 
