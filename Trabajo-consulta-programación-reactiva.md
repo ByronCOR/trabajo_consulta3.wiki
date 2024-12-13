@@ -26,19 +26,21 @@ Simplifica la programación de aplicaciones concurrentes: La programación react
 Mejora el rendimiento: La programación reactiva se diseña para minimizar el tiempo de respuesta y mejorar el rendimiento de la aplicación. Esto permite que la aplicación responda rápidamente a las solicitudes del usuario. 
 
 ### Desventajas 
-Complejidad elevada: Requiere un conocimiento más profundo, lo que dificulta la implementación y el diagnóstico de errores.
-Curva de aprendizaje pronunciada: Los desarrolladores necesitan más tiempo para dominar los conceptos antes de aplicarlos efectivamente.
+* Complejidad elevada: Requiere un conocimiento más profundo, lo que dificulta la implementación y el diagnóstico de errores.
+* Curva de aprendizaje pronunciada: Los desarrolladores necesitan más tiempo para dominar los conceptos antes de aplicarlos efectivamente.
 * Soporte limitado: Por ser relativamente nueva, tiene menos documentación y recursos disponibles en comparación con enfoques más tradicionales.
 
 
-// Programación Reactiva en Scala
+### Programación Reactiva en Scala
 
-// **Akka Streams**
-// Descripción: Parte de la plataforma Akka, diseñada para manejar flujos de datos reactivos con backpressure.
-// Características:
-// - Manejo eficiente de flujos concurrentes.
-// - Implementa el estándar Reactive Streams.
-// - Backpressure integrado.
+*  **Akka Streams**
+ Descripción: Parte de la plataforma Akka, diseñada para manejar flujos de datos reactivos con backpressure.
+
+* Características:
+* Manejo eficiente de flujos concurrentes.
+* Implementa el estándar Reactive Streams.
+* Backpressure integrado.
+```scala
 import akka.actor.ActorSystem
 import akka.stream.scaladsl.{Source, Sink}
 
@@ -48,12 +50,14 @@ Source(1 to 10)
   .map(_ * 2)           // Transforma cada elemento multiplicándolo por 2
   .filter(_ % 3 == 0)   // Filtra los elementos divisibles por 3
   .runWith(Sink.foreach(println)) // Imprime 6, 12, 18
-
-// **Monix**
-// Descripción: Una biblioteca funcional para programación reactiva, con soporte para flujos asíncronos (Observable) y tareas (Task).
-// Características:
-// - Flujos concurrentes con backpressure.
-// - Integración con estructuras funcionales como Task.
+```
+* **Monix**
+* Descripción: 
+Una biblioteca funcional para programación reactiva, con soporte para flujos asíncronos (Observable) y tareas (Task).
+* **Características:**
+* Flujos concurrentes con backpressure.
+* Integración con estructuras
+ 
 import monix.eval.Task
 import monix.execution.Scheduler.Implicits.global
 
