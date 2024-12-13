@@ -80,16 +80,17 @@ class HomeController extends Controller {
   }
 }
 ```
-// **Reactive Streams**
-// Descripción: Un estándar para manejar flujos de datos reactivos con backpressure.
+###  **Reactive Streams**
+###  Descripción: 
+Un estándar para manejar flujos de datos reactivos con backpressure.
 // Características:
 // - Define interfaces para Publisher, Subscriber, Processor.
 // - Interoperable con frameworks como Akka Streams y Monix.
 
-// Operadores de Programación Reactiva
+##  Operadores de Programación Reactiva
 
-// Operador `map` - Transformación
-// Descripción: Aplica una función a cada elemento del flujo.
+### Operador `map` - Transformación
+### Descripción: Aplica una función a cada elemento del flujo.
 Source(1 to 10)
   .map(_ * 2) // Multiplica cada elemento por 2
   .runWith(Sink.foreach(println)) // Imprime los resultados
@@ -101,8 +102,8 @@ Observable.range(1, 10)
   .foreachL(println) // Imprime los resultados
   .runToFuture
 
-// Operador `filter` - Filtrado
-// Descripción: Excluye elementos que no cumplan con una condición.
+### Operador `filter` - Filtrado
+### Descripción: Excluye elementos que no cumplan con una condición.
 Source(1 to 10)
   .filter(_ % 2 == 0) // Solo permite los números pares
   .runWith(Sink.foreach(println))
@@ -112,8 +113,9 @@ Observable.range(1, 10)
   .foreachL(println) // Imprime los resultados
   .runToFuture
 
-// Operador `fold` - Acumulación
-// Descripción: Reduce los elementos del flujo a un único valor.
+### Operador `fold` - Acumulación
+###  Descripción: 
+Reduce los elementos del flujo a un único valor.
 Source(1 to 10)
   .runFold(0)(_ + _) // Suma todos los números del rango
   .foreach(println)
@@ -122,8 +124,9 @@ Observable.range(1, 10)
   .foldLeftL(0)(_ + _) // Suma todos los números del rango
   .runToFuture.foreach(println)
 
-// Operador `merge` - Combinación
-// Descripción: Combina múltiples flujos en uno solo.
+###  Operador `merge` - Combinación
+###  Descripción: 
+Combina múltiples flujos en uno solo.
 import akka.stream.scaladsl.Merge
 
 val source1 = Source(1 to 5)
@@ -137,8 +140,9 @@ obs1.merge(obs2) // Combina dos flujos
   .foreachL(println)
   .runToFuture
 
-// Operador `throttle` - Control de velocidad
-// Descripción: Limita la velocidad de emisión de datos.
+###  Operador `throttle` - Control de velocidad
+###  Descripción: Limita la velocidad de emisión de datos.
+
 import scala.concurrent.duration._
 
 Source(1 to 100)
